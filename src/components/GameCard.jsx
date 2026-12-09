@@ -1,7 +1,6 @@
 import { useState } from "react";
 
 function GameCard({ game }) {
-  // TODO: wyświetlić obraz, gatunek, rok, cenę i opis gry
   const [details, setDetails] = useState(false)
 
   return (
