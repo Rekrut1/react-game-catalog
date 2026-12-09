@@ -1,6 +1,56 @@
+body{
+  background-color: rgb(33, 33, 36);
+}
 .app-title {
   margin: 24px 0;
   text-align: center;
+  font-size: 60px;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
 }
+.app-header{
+  color: rgb(225, 222, 252);
+  padding: 7px;
+}
+.search-bar{
+}
+.search-input{
+
+}
+.game-catalog{
+
+}
+.game-list{
+
+}
+.game-card{
+  background-color: rgb(41, 41, 58);
+  color: rgb(225, 222, 252);
+}
+.game-card button{
+  background-color: rgb(36, 36, 71);
+  color: rgb(210, 205, 248);
+  border-color: rgb(210, 205, 248);
+}
+.game-card button:hover{
+  background-color: rgb(22, 22, 53);
+  color: rgb(246, 245, 255);
+  border-color: rgb(22, 22, 53);
+}
+.game-card-image{
+
+}
+.game-card-title{
+
+}
+.game-card-genre{
+
+}
+.game-card-price{
+
+}
+.game-card-description{
+
+}
+
 
 /* TODO: dodać style pozostałych klas (lista w README.md) */
