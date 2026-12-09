@@ -50,7 +50,9 @@ body{
 
 }
 .game-card-title{
-
+  font-style: italic;
+  font-weight: bold;
+  text-align: center;
 }
 .game-card-genre{
 
