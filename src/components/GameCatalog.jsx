@@ -1,12 +1,13 @@
 import SearchBar from "./SearchBar.jsx";
 import GameCard from "./GameCard.jsx";
+import { useState } from "react";
 
 function GameCatalog({ games }) {
   // TODO: dodać stan wyszukiwarki (useState)
   // TODO: przekazać searchText i onSearchChange do SearchBar
   // TODO: wyfiltrować gry po tytule (filter)
   // TODO: wyświetlić wszystkie gry zamiast jednej (map)
-
+  const [wyszukiwarka, setWyszukiwarka] = useState(null)
   return (
     <div className="game-catalog">
       <SearchBar />
