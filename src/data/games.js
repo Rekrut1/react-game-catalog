@@ -26,7 +26,7 @@ export const games = [
     price: 20.48,
     year: 2011,
     description:
-      "A randomly generated action RPG shooter with heavy Rogue-like elements.",
+      "Losowo generowana gra akcji z gatunku RPG/strzelanek, zawierająca wyraźne elementy typu roguelike.",
     image: "/images/TheBindingOfIsaac.jpg",
   },
   {
@@ -36,7 +36,7 @@ export const games = [
     price: 92.07,
     year: 2018,
     description:
-      "jednoosobowa platformówka 2D niezależnego studia Maddy Makes Games",
+      "Jednoosobowa platformówka 2D niezależnego studia Maddy Makes Games",
     image: "/images/Celeste.jpg",
   },
   {
@@ -56,7 +56,7 @@ export const games = [
     price: 130,
     year: 2009,
     description:
-      "kultowa gra komputerowa typu sandbox i survival w otwartym, losowo generowanym świecie zbudowanym z bloków",
+      "Kultowa gra komputerowa typu sandbox i survival w otwartym, losowo generowanym świecie zbudowanym z bloków",
     image: "/images/Minecraft.jpg",
   },
   {
@@ -76,7 +76,7 @@ export const games = [
     price: 123.15,
     year: 2018,
     description:
-      ". W grze budujesz i rozwijasz sieć placówek medycznych w hrabstwie Two Point, diagnozując oraz lecząc absurdalne dolegliwości.",
+      "W grze budujesz i rozwijasz sieć placówek medycznych w hrabstwie Two Point, diagnozując oraz lecząc absurdalne dolegliwości.",
     image: "/images/TwoPointHospital.jpg",
   },
   {
@@ -86,7 +86,7 @@ export const games = [
     price: 205.22,
     year: 2006,
     description:
-      "You play as a prisoner helping stop a fanatical cult called the Mythic Dawn from opening gates to the demonic realm of Oblivion and finding the rightful heir to the throne.",
+      "Wcielasz się w postać więźnia, który pomaga powstrzymać fanatyczny kult o nazwie „Mityczny Świt” (Mythic Dawn) przed otwarciem bram do demonicznej krainy Otchłani (Oblivion) ​​oraz odnaleźć prawowitego następcę tronu.",
     image: "/images/Oblivion.jpg",
   },
   {
@@ -96,7 +96,7 @@ export const games = [
     price: 20.49,
     year: 2013,
     description:
-      "an influential incremental (idle) game created in 2013 by Julien 'Orteil' Thiennot (DashNet), where you click a giant cookie to bake cookies, automate production, and grow your output to absurd numbers.",
+      "Wpływowa gra typu „incremental” (tzw. gra bezczynności), stworzona w 2013 roku przez Juliena „Orteila” Thiennota (DashNet), w której klika się w wielkie ciastko, aby wypiekać kolejne ciastka, automatyzować produkcję i zwiększać jej skalę do absurdalnych rozmiarów.",
     image: "/images/CookieClicker.jpg",
   },
   // TODO: dodać kolejne gry (minimum 10) w takiej samej strukturze
