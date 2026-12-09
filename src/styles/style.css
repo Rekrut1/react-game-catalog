@@ -13,8 +13,18 @@ body{
 }
 .search-bar{
 }
+.search-input::-webkit-input-placeholder{
+  color: rgb(225, 222, 252);
+}
 .search-input{
-
+  background-color: rgb(51, 51, 63);
+  color: rgb(225, 222, 252);
+  border-color: rgb(225, 222, 252);
+}
+.search-input:focus{
+  background-color: rgb(40, 40, 58);
+  color: rgb(225, 222, 252);
+  -webkit-box-shadow: inset 0 1px 1px rgb(225, 222, 252), 0 0 8px rgb(202, 197, 243);
 }
 .game-catalog{
 
@@ -23,18 +33,18 @@ body{
 
 }
 .game-card{
-  background-color: rgb(41, 41, 58);
+  background-color: rgb(51, 51, 63);
   color: rgb(225, 222, 252);
 }
 .game-card button{
-  background-color: rgb(36, 36, 71);
+  background-color: rgb(39, 39, 54);
   color: rgb(210, 205, 248);
   border-color: rgb(210, 205, 248);
 }
 .game-card button:hover{
-  background-color: rgb(22, 22, 53);
+  background-color: rgb(31, 31, 48);
   color: rgb(246, 245, 255);
-  border-color: rgb(22, 22, 53);
+  border-color: rgb(31, 31, 48);
 }
 .game-card-image{
 
