@@ -19,8 +19,28 @@ export const games = [
       "Gra logiczna, w której rozwiązujesz zagadki za pomocą portali.",
     image: "/images/Portal2.jpg",
   },
-    {
+  {
     id: 3,
+    title: "The Binding of Isaac",
+    genre: "action RPG shooter",
+    price: 20.48,
+    year: 2011,
+    description:
+      "A randomly generated action RPG shooter with heavy Rogue-like elements.",
+    image: "/images/TheBindingOfIsaac.jpg",
+  },
+  {
+    id: 4,
+    title: "Celeste",
+    genre: "Platformer",
+    price: 92.07,
+    year: 2018,
+    description:
+      "jednoosobowa platformówka 2D niezależnego studia Maddy Makes Games",
+    image: "/images/Celeste.jpg",
+  },
+  {
+    id: 5,
     title: "The Binding of Isaac",
     genre: "action RPG shooter",
     price: 20.48,
