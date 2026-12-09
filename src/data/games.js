@@ -7,7 +7,7 @@ export const games = [
     year: 2015,
     description:
       "Gra RPG z otwartym światem, w której wcielasz się w wiedźmina Geralta z Rivii.",
-    image: "/images/placeholder.svg",
+    image: "/images/TheWitcherWildHunt.jpg",
   },
   {
     id: 2,
@@ -17,7 +17,17 @@ export const games = [
     year: 2011,
     description:
       "Gra logiczna, w której rozwiązujesz zagadki za pomocą portali.",
-    image: "/images/placeholder.svg",
+    image: "/images/Portal2.jpg",
+  },
+    {
+    id: 3,
+    title: "The Binding of Isaac",
+    genre: "action RPG shooter",
+    price: 20.48,
+    year: 2011,
+    description:
+      "A randomly generated action RPG shooter with heavy Rogue-like elements.",
+    image: "/images/TheBindingOfIsaac.jpg",
   },
   // TODO: dodać kolejne gry (minimum 10) w takiej samej strukturze
 ];
