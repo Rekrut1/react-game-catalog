@@ -1,17 +1,19 @@
 body{
   background-color: rgb(33, 33, 36);
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
 }
 .app-title {
   margin: 24px 0;
   text-align: center;
   font-size: 60px;
-  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  font-weight: bold;
 }
 .app-header{
   color: rgb(225, 222, 252);
   padding: 7px;
 }
 .search-bar{
+
 }
 .search-input::-webkit-input-placeholder{
   color: rgb(225, 222, 252);
