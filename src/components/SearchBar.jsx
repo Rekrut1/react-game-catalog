@@ -6,7 +6,7 @@ function SearchBar({ searchText, onSearchChange }) {
         className="form-control search-input"
         placeholder="Szukaj gry po tytule"
         value={searchText}
-        onChange={(e) => onSearchChange(e.target.value)}
+        onChange={onSearchChange}
       />
     </div>
   );
